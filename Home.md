@@ -99,8 +99,8 @@ highlighter.run();
 
 对于常见需求，可直接通过配置与 API 方法调用即可实现。针对定制化需求，web-highlighter 还提供了多个钩子函数用以拓展其功能，让开发者拥有更多的控制权。
 
-- API 功能列表：详见 [API 介绍相关文档](./docs/API.md)。
-- 针对特质化需求，可通过暴露的钩子函数灵活组装功能，并集成至 React/Vue 内。相关[使用文档可参考这里](./docs/ADVANCE.md)。
+- API 功能列表：详见 [API 介绍相关文档](https://github.com/alienzhou/web-highlighter/wiki/Basic-Options-&-APIs)。
+- 针对特质化需求，可通过暴露的钩子函数灵活组装功能，并集成至 React/Vue 内。相关[使用文档可参考这里](https://github.com/alienzhou/web-highlighter/wiki/Advance-Usage)。
 
 ## 贡献代码
 
