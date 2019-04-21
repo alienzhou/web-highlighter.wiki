@@ -7,7 +7,7 @@
 
 > 与页面结构非耦合、支持持久化的文本划词高亮库。
 
-![](./docs/img/sample.gif)
+![](https://github.com/alienzhou/web-highlighter/raw/master/docs/img/sample.gif)
 
 用于实现非耦合的文本区域高亮功能（例如在文本阅读器、博客文章页面、小说阅读页面）；
 
