@@ -26,7 +26,7 @@ var highlighter = new Highlighter({
 });
 ```
 
-## API
+## APIs
 
 ### `highlighter.run()`
 
